@@ -1,1 +1,11 @@
-.venv
+#ignorar informação de sessão
+.venv/
+
+#ignorar configurações locais do vscode
+.vscode/
+*.code-workspace
+
+#ignorar lixos do sistema operacional
+.DS_Store
+Thumbs.db
+
